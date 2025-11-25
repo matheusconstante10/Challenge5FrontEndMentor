@@ -1,0 +1,59 @@
+* {
+    font-family: "DM Sans";
+}
+
+.body {}
+
+
+.content {
+    display: flex;
+    place-self: center;
+    gap: 30px;
+
+    .dvschedule {
+        width: 19%;
+        height: 40vh;
+
+        background-color: hsl(31, 66%, 93%);
+
+        font-size: 1.7rem;
+        line-height: 1.5rem;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 10px;
+        padding: 1rem;
+
+        .quickdestaque{
+            align-self: start;
+            color: hsl(256, 67%, 59%);
+            font-style: italic;
+        }
+
+        img {
+            margin-top: 30px;
+            width: 100px;
+            object-fit: cover;
+        }
+    }
+
+    .dvsocial{
+        width: 50%;
+        height: 33vh;
+        text-align: center;
+
+        background-color: hsl(256, 67%, 59%);
+        color: white;
+
+        img{
+            width: 100px;
+            object-fit: cover;
+        }
+
+    }
+
+
+}
